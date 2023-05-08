@@ -49,7 +49,8 @@
 [Beauty] CSS 및 디자인에 대한 커밋
 [Publish] 퍼블리싱 관련 커밋
 [Setup] 폴더 구조나 세팅 관련 커밋
-
+```
+```
 ex) 
 [Beauty] 로그인 Style 작성
 
