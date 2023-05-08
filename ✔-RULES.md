@@ -2,18 +2,25 @@
 
 - 변수는 CamelCase를 기본으로 한다.
     - 예) userEmail, userCellPhone ...
+
 - 컴포넌트파일은 PascalCase를 기본으로 한다.
     - 예) LandingCarousel, PostCard...
+
 - 페이지파일은 PascalCase를 기본으로 한다.
     - 예) LandingPage, LoginPage...
+
 - 패키지명(폴더명)은 소문자를 사용한다.
     - 에) frontend, useremail
+
 - ENUM이나 상수는 대문자로 네이밍하고 ( - )을 사용하지 않는다
     - 예) NORMAL_STATUS ...
+
 - 함수명은 소문자로 시작하고 동사로 네이밍한다.
     - 예) getUserId(), isNormar() ...
+
 - 클래스명은 명사로 작성하고 UpperCamelCase를 사용한다.
     - 예) UserEmail, Address ...
+
 - API 변수나 메서드, 함수에서는 findXXX형식의 네이밍 쿼리메소드를 사용하므로 개발자 정의 메소드는 getXXX를 정의해서 사용한다
 
 ## 커밋 메시지 7가지 규칙
